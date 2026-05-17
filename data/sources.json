@@ -1,0 +1,34 @@
+{
+  "gdp.csv": {
+    "description": "World Bank Open Data — GDP at current USD (NY.GDP.MKTP.CD), GDP growth % (NY.GDP.MKTP.KD.ZG), GDP per capita USD (NY.GDP.PCAP.CD)",
+    "url": "https://data.worldbank.org"
+  },
+  "population.csv": {
+    "description": "World Bank Open Data — Total population (SP.POP.TOTL), Urban population % (SP.URB.TOTL.IN.ZS)",
+    "url": "https://data.worldbank.org"
+  },
+  "inflation.csv": {
+    "description": "World Bank Open Data (FP.CPI.TOTL.ZG) for CPI; RBI Handbook of Statistics on Indian Economy for WPI",
+    "url": "https://rbi.org.in"
+  },
+  "trade.csv": {
+    "description": "RBI Handbook of Statistics on Indian Economy; World Bank (BX.GSR.GNFS.CD) for goods and services exports/imports",
+    "url": "https://rbi.org.in/scripts/AnnualPublications.aspx"
+  },
+  "fiscal.csv": {
+    "description": "Ministry of Finance India (Union Budget documents), RBI Handbook of Statistics on Indian Economy, Comptroller and Auditor General of India (CAG)",
+    "url": "https://www.indiabudget.gov.in"
+  },
+  "agriculture.csv": {
+    "description": "Ministry of Agriculture & Farmers Welfare — Directorate of Economics and Statistics (DES), MoSPI National Accounts Statistics",
+    "url": "https://eands.dacnet.nic.in"
+  },
+  "hdi_poverty.csv": {
+    "description": "UNDP Human Development Reports (HDI index, life expectancy, literacy); World Bank PovcalNet / Poverty & Inequality Platform (poverty headcount); World Bank (infant mortality SP.DYN.IMRT.IN)",
+    "url": "https://hdr.undp.org"
+  },
+  "forex_reserves.csv": {
+    "description": "RBI Weekly Statistical Supplement and Handbook of Statistics on Indian Economy — foreign exchange reserves and INR/USD exchange rate",
+    "url": "https://rbi.org.in"
+  }
+}
